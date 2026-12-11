@@ -53,8 +53,11 @@ alias dcs='docker compose stop'
 
 alias k='kubectl'
 alias klog='kubectl logs -f'
+alias kprev='kubectl logs --previous --tail=200'
 alias kno='kubectl get no'
-alias kpow='kubectl get po -w'
+alias kpow='kubectl get po -o wide -w'
+alias ksv='kubectl get svc,endpoints -o wide'
+alias kev='kubectl get events --sort-by=.lastTimestamp'
 
 # Add an "alert" alias for long running commands.  Use like so:
 #   sleep 10; alert
